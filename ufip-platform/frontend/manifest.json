@@ -1,0 +1,21 @@
+{
+  "name": "UFIP - Unified FinTech Interoperability Platform",
+  "short_name": "UFIP",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#006b3f",
+  "description": "Unified Digital Wallet for Zimbabwe",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjUwIiBmaWxsPSIjMDA2YjNmIi8+PHBhdGggZD0iTTUwIDIwIEw4MCA4MCBMMjAgODAgWiIgZmlsbD0iI2ZmZDEwMCIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iNjUiIHI9IjE1IiBmaWxsPSIjZDIxMDM0Ii8+PGNpcmNsZSBjeD0iNTAiIGN5PSI2NSIgcj0iNSIgZmlsbD0iIzAwMDAwMCIvPjwvc3ZnPg==",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHZpZXdCb3g9IjAgMCAxMDAgMTAwIiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciPjxjaXJjbGUgY3g9IjUwIiBjeT0iNTAiIHI9IjUwIiBmaWxsPSIjMDA2YjNmIi8+PHBhdGggZD0iTTUwIDIwIEw4MCA4MCBMMjAgODAgWiIgZmlsbD0iI2ZmZDEwMCIvPjxjaXJjbGUgY3g9IjUwIiBjeT0iNjUiIHI9IjE1IiBmaWxsPSIjZDIxMDM0Ii8+PGNpcmNsZSBjeD0iNTAiIGN5PSI2NSIgcj0iNSIgZmlsbD0iIzAwMDAwMCIvPjwvc3ZnPg==",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
